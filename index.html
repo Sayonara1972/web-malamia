@@ -503,19 +503,23 @@
   <section id="contacto">
     <h2 class="section-title">Contacto</h2>
     <p class="section-subtitle">Para contratación, entrevistas, colaboraciones o cualquier consulta.</p>
-    <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('ct-msg').style.display='block';">
-      <input type="text" placeholder="Nombre o medio / sala" required />
-      <input type="email" placeholder="Correo electrónico" required />
-      <select required>
-        <option value="">Selecciona un asunto</option>
-        <option value="contratacion">Contratación / Conciertos</option>
-        <option value="prensa">Prensa / Entrevistas</option>
-        <option value="otros">Otros</option>
-      </select>
-      <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
-      <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Enviar mensaje</button>
-      <p id="ct-msg" class="form-feedback">Mensaje enviado correctamente. Te responderemos lo antes posible.</p>
-    </form>
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="d9df25d7-4b21-444f-a0a7-dadbea4a6758">
+    <input type="hidden" name="subject" value="Nuevo mensaje desde somosmalamia.com">
+    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+    <input type="text" name="nombre" placeholder="Nombre o medio / sala" required maxlength="100" />
+    <input type="email" name="email" placeholder="Correo electrónico" required maxlength="100" />
+    <select name="asunto" required>
+      <option value="">Selecciona un asunto</option>
+      <option value="contratacion">Contratación / Conciertos</option>
+      <option value="prensa">Prensa / Entrevistas</option>
+      <option value="otros">Otros</option>
+    </select>
+    <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required maxlength="2000"></textarea>
+    <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Enviar mensaje</button>
+    <p id="ct-msg" class="form-feedback">Mensaje enviado correctamente. Te responderemos lo antes posible.</p>
+  </form>
   </section>
 
   <footer id="legal">
