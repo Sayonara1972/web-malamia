@@ -406,3 +406,132 @@
 
   <section id="conciertos">
     <h2 class="section-title">Conciertos</h2>
+    <p class="section-subtitle">Próximas fechas confirmadas. Apúntate a la newsletter para enterarte antes que nadie.</p>
+    <div class="tour-list">
+      <div class="tour-row">
+        <span class="tour-date">Próximamente</span>
+        <span class="tour-city">Madrid</span>
+        <span class="tour-venue">Presentación oficial (Sala por anunciar)</span>
+        <a href="#newsletter" class="btn btn-outline">Avísame</a>
+      </div>
+      <div class="tour-row">
+        <span class="tour-date">Próximamente</span>
+        <span class="tour-city">Las Rozas, Madrid</span>
+        <span class="tour-venue">Concierto en acústico</span>
+        <a href="#newsletter" class="btn btn-outline">Avísame</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tienda">
+    <h2 class="section-title">Tienda oficial</h2>
+    <p class="section-subtitle">Merchandising impreso bajo demanda con envío directo a tu casa.</p>
+    <div class="shop-grid">
+      <article class="product-card">
+        <img src="public/images/camiseta-negra.jpg" alt="Camiseta negra MalaMía" />
+        <div class="product-info">
+          <h3>Camiseta MalaMía (Negra)</h3>
+          <span class="product-price">25,00 €</span>
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Comprar en la tienda</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <img src="public/images/sudadera-logo.jpg" alt="Sudadera con logo de MalaMía" />
+        <div class="product-info">
+          <h3>Sudadera «Ha valido la pena»</h3>
+          <span class="product-price">45,00 €</span>
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Comprar en la tienda</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <img src="public/images/totebag-malamia.jpg" alt="Tote bag oficial MalaMía" />
+        <div class="product-info">
+          <h3>Tote bag de algodón</h3>
+          <span class="product-price">15,00 €</span>
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Comprar en la tienda</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="newsletter">
+    <div class="newsletter-box">
+      <h2 class="section-title">Únete a la lista de correo</h2>
+      <p class="section-subtitle" style="margin: 0 auto 1.5rem;">Entérate antes que nadie de las próximas fechas, lanzamientos y ediciones limitadas.</p>
+      <form class="newsletter-form" action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('nl-msg').style.display='block';">
+        <input type="email" name="email_address" placeholder="Tu correo electrónico" required />
+        <label class="checkbox-row">
+          <input type="checkbox" required />
+          <span>Acepto la <a href="#legal" style="text-decoration: underline;">Política de privacidad</a> y recibir novedades de MalaMía.</span>
+        </label>
+        <button type="submit" class="btn btn-primary">Suscribirme</button>
+        <p id="nl-msg" class="form-feedback">¡Gracias por apuntarte! Revisa tu correo para confirmar la suscripción.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="epk">
+    <h2 class="section-title">EPK / Prensa y Contratación</h2>
+    <p class="section-subtitle">Acceso libre y directo para periodistas, blogueros, emisoras y promotores de salas.</p>
+    <div class="epk-grid">
+      <div>
+        <h3 style="margin-bottom: 0.75rem;">Biografía corta</h3>
+        <p style="color: var(--texto-suave); margin-bottom: 1.5rem;">
+          MalaMía es una banda madrileña de pop-rock melódico que apuesta por canciones directas, guitarras con carácter y letras sin artificios. Con su primer single, <em>«Ha valido la pena»</em>, inauguran una etapa centrada en el directo honesto y el sonido orgánico.
+        </p>
+        <h3 style="margin-bottom: 0.75rem;">Datos clave</h3>
+        <ul style="color: var(--texto-suave); padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem;">
+          <li><strong>Estilo:</strong> Pop-rock melódico / Rock suave</li>
+          <li><strong>Ciudad:</strong> Madrid, España</li>
+          <li><strong>Primer single:</strong> «Ha valido la pena»</li>
+        </ul>
+      </div>
+      <div class="epk-card">
+        <h3>Material descargable</h3>
+        <p style="font-size: 0.9rem; color: var(--texto-suave);">Recursos listos para publicación.</p>
+        <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Descargar fotos en alta resolución</a>
+        <a href="#" class="btn btn-outline" target="_blank" rel="noopener">Descargar dossier de prensa (PDF)</a>
+        <a href="public/images/logo.svg" class="btn btn-outline" download>Descargar logo oficial (SVG)</a>
+        <a href="#" class="btn btn-outline" target="_blank" rel="noopener">Rider técnico y stage plot</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2 class="section-title">Contacto</h2>
+    <p class="section-subtitle">Para contratación, entrevistas, colaboraciones o cualquier consulta.</p>
+    <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('ct-msg').style.display='block';">
+      <input type="text" placeholder="Nombre o medio / sala" required />
+      <input type="email" placeholder="Correo electrónico" required />
+      <select required>
+        <option value="">Selecciona un asunto</option>
+        <option value="contratacion">Contratación / Conciertos</option>
+        <option value="prensa">Prensa / Entrevistas</option>
+        <option value="otros">Otros</option>
+      </select>
+      <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Enviar mensaje</button>
+      <p id="ct-msg" class="form-feedback">Mensaje enviado correctamente. Te responderemos lo antes posible.</p>
+    </form>
+  </section>
+
+  <footer id="legal">
+    <div class="brand" style="justify-content: center;">
+      <img src="public/images/logo.svg" alt="MalaMía" style="height: 40px;" />
+    </div>
+    <div class="footer-links">
+      <a href="#" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">TikTok</a>
+      <a href="#" target="_blank" rel="noopener">YouTube</a>
+      <a href="#" target="_blank" rel="noopener">Spotify</a>
+    </div>
+    <div class="footer-links" style="font-size: 0.78rem;">
+      <a href="#">Aviso legal</a>
+      <a href="#">Política de privacidad</a>
+      <a href="#">Política de cookies</a>
+    </div>
+    <p style="font-size: 0.78rem; color: var(--texto-suave);">© 2026 MalaMía. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
