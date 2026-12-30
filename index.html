@@ -503,7 +503,7 @@
   <section id="contacto">
     <h2 class="section-title">Contacto</h2>
     <p class="section-subtitle">Para contratación, entrevistas, colaboraciones o cualquier consulta.</p>
-    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="d9df25d7-4b21-444f-a0a7-dadbea4a6758">
     <input type="hidden" name="subject" value="Nuevo mensaje desde somosmalamia.com">
     <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
@@ -517,9 +517,46 @@
       <option value="otros">Otros</option>
     </select>
     <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required maxlength="2000"></textarea>
-    <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Enviar mensaje</button>
-    <p id="ct-msg" class="form-feedback">Mensaje enviado correctamente. Te responderemos lo antes posible.</p>
+    <button type="submit" id="ct-btn" class="btn btn-primary" style="align-self: flex-start;">Enviar mensaje</button>
+    <p id="ct-msg" class="form-feedback" style="display: none;">Mensaje enviado correctamente. Te responderemos lo antes posible.</p>
   </form>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    const msg = document.getElementById('ct-msg');
+    const btn = document.getElementById('ct-btn');
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      btn.disabled = true;
+      btn.textContent = 'Enviando...';
+      msg.style.display = 'none';
+
+      const formData = new FormData(form);
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+        const data = await response.json();
+
+        if (data.success) {
+          msg.textContent = 'Mensaje enviado correctamente. Te responderemos lo antes posible.';
+          msg.style.display = 'block';
+          form.reset();
+        } else {
+          msg.textContent = 'Hubo un error al enviar el mensaje. Inténtalo de nuevo más tarde.';
+          msg.style.display = 'block';
+        }
+      } catch (error) {
+        msg.textContent = 'Error de conexión. Comprueba tu red e inténtalo de nuevo.';
+        msg.style.display = 'block';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Enviar mensaje';
+      }
+    });
+  </script>
   </section>
 
   <footer id="legal">
