@@ -7,7 +7,6 @@
   <meta name="description" content="Web oficial de MalaMía. Escucha el nuevo single 'Ha valido la pena', consulta próximas fechas de conciertos, tienda de merchandising y EPK para prensa." />
   <link rel="icon" type="image/svg+xml" href="public/images/logo.svg" />
 
-  <!-- Tipografías editoriales: serif clásica + sans-serif limpia -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet" />
@@ -44,7 +43,7 @@
     a { color: inherit; text-decoration: none; }
     img { max-width: 100%; display: block; }
 
-    /* Cabecera fija */
+    /* Cabecera fija: SOLO LOGO */
     header {
       position: fixed;
       top: 0; left: 0; right: 0;
@@ -52,7 +51,7 @@
       background: rgba(14, 14, 14, 0.92);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--borde);
-      padding: 0.9rem 1.5rem;
+      padding: 0.75rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -61,17 +60,10 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 0.75rem;
     }
     .brand img {
-      height: 38px;
+      height: 48px;
       width: auto;
-    }
-    .brand span {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.25rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
     }
 
     nav ul {
@@ -98,7 +90,6 @@
       cursor: pointer;
     }
 
-    /* Secciones */
     section {
       padding: 5.5rem 1.5rem;
       max-width: 1120px;
@@ -142,7 +133,6 @@
     }
     .btn-outline:hover { background: var(--madera-oscura); }
 
-    /* Portada / Hero */
     .hero {
       min-height: 100vh;
       max-width: 100%;
@@ -195,7 +185,6 @@
       color: var(--texto-suave);
     }
 
-    /* Galería */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -215,7 +204,6 @@
     }
     .gallery-item:hover img { transform: scale(1.04); }
 
-    /* Conciertos */
     .tour-list {
       border-top: 1px solid var(--borde);
     }
@@ -231,7 +219,6 @@
     .tour-city { font-weight: 500; }
     .tour-venue { color: var(--texto-suave); }
 
-    /* Tienda */
     .shop-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -263,7 +250,6 @@
       margin-bottom: 0.5rem;
     }
 
-    /* Newsletter (Kit) */
     .newsletter-box {
       background: linear-gradient(135deg, var(--madera-oscura), var(--bg-carbon));
       border: 1px solid var(--cuero);
@@ -302,7 +288,6 @@
     }
     .checkbox-row input { width: auto; margin-top: 0.25rem; }
 
-    /* EPK / Prensa */
     .epk-grid {
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
@@ -322,7 +307,6 @@
       gap: 0.9rem;
     }
 
-    /* Contacto */
     .contact-form {
       max-width: 640px;
       display: flex;
@@ -336,7 +320,6 @@
       display: none;
     }
 
-    /* Pie de página */
     footer {
       border-top: 1px solid var(--borde);
       padding: 3rem 1.5rem;
@@ -374,11 +357,10 @@
 </head>
 <body>
 
-  <!-- Cabecera fija -->
+  <!-- Cabecera fija: SOLO LOGO -->
   <header>
     <a href="#inicio" class="brand">
-      <img src="public/images/logo.svg" alt="Logo oficial de MalaMía" onerror="this.style.display='none'" />
-      <span>MalaMía</span>
+      <img src="public/images/logo.svg" alt="Logo oficial de MalaMía" />
     </a>
     <button class="menu-toggle" aria-label="Abrir menú" onclick="document.getElementById('nav-menu').classList.toggle('open')">☰</button>
     <nav>
@@ -392,7 +374,6 @@
     </nav>
   </header>
 
-  <!-- 1. Portada / Single -->
   <section id="inicio" class="hero">
     <div class="hero-inner">
       <p class="eyebrow">Nuevo single · Disponible muy pronto</p>
@@ -407,13 +388,11 @@
       </div>
 
       <div class="embed-box">
-        <!-- REPRODUCTOR: Pega aquí el código iframe de Spotify o YouTube del single "Ha valido la pena" cuando se estrene -->
         Espacio preparado para el reproductor de <strong>Spotify / YouTube</strong> de <em>«Ha valido la pena»</em>.
       </div>
     </div>
   </section>
 
-  <!-- 2. Galería -->
   <section id="galeria">
     <h2 class="section-title">En imágenes</h2>
     <p class="section-subtitle">Momentos de ensayo, estudio y directo de MalaMía.</p>
@@ -425,149 +404,5 @@
     </div>
   </section>
 
-  <!-- 3. Calendario de conciertos -->
   <section id="conciertos">
     <h2 class="section-title">Conciertos</h2>
-    <p class="section-subtitle">Próximas fechas confirmadas. Apúntate a la newsletter para enterarte antes que nadie.</p>
-
-    <!-- BANDSINTOWN: Puedes sustituir esta lista por el widget oficial de Bandsintown cuando tengáis fechas activas -->
-    <div class="tour-list">
-      <div class="tour-row">
-        <span class="tour-date">Próximamente</span>
-        <span class="tour-city">Madrid</span>
-        <span class="tour-venue">Presentación oficial (Sala por anunciar)</span>
-        <a href="#newsletter" class="btn btn-outline">Avísame</a>
-      </div>
-      <div class="tour-row">
-        <span class="tour-date">Próximamente</span>
-        <span class="tour-city">Las Rozas, Madrid</span>
-        <span class="tour-venue">Concierto en acústico</span>
-        <a href="#newsletter" class="btn btn-outline">Avísame</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. Tienda externa (Printful) -->
-  <section id="tienda">
-    <h2 class="section-title">Tienda oficial</h2>
-    <p class="section-subtitle">Merchandising impreso bajo demanda con envío directo a tu casa.</p>
-    <div class="shop-grid">
-      <article class="product-card">
-        <img src="public/images/camiseta-negra.jpg" alt="Camiseta negra MalaMía" />
-        <div class="product-info">
-          <h3>Camiseta MalaMía (Negra)</h3>
-          <span class="product-price">25,00 €</span>
-          <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Comprar en la tienda</a>
-        </div>
-      </article>
-      <article class="product-card">
-        <img src="public/images/sudadera-logo.jpg" alt="Sudadera con logo de MalaMía" />
-        <div class="product-info">
-          <h3>Sudadera «Ha valido la pena»</h3>
-          <span class="product-price">45,00 €</span>
-          <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Comprar en la tienda</a>
-        </div>
-      </article>
-      <article class="product-card">
-        <img src="public/images/totebag-malamia.jpg" alt="Tote bag oficial MalaMía" />
-        <div class="product-info">
-          <h3>Tote bag de algodón</h3>
-          <span class="product-price">15,00 €</span>
-          <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Comprar en la tienda</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- 5. Newsletter (Kit / ConvertKit) -->
-  <section id="newsletter">
-    <div class="newsletter-box">
-      <h2 class="section-title">Únete a la lista de correo</h2>
-      <p class="section-subtitle" style="margin: 0 auto 1.5rem;">Entérate antes que nadie de las próximas fechas, lanzamientos y ediciones limitadas.</p>
-
-      <!-- KIT (CONVERTKIT): Sustituye el atributo action por la URL de tu formulario de Kit -->
-      <form class="newsletter-form" action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('nl-msg').style.display='block';">
-        <input type="email" name="email_address" placeholder="Tu correo electrónico" required />
-        <label class="checkbox-row">
-          <input type="checkbox" required />
-          <span>Acepto la <a href="#legal" style="text-decoration: underline;">Política de privacidad</a> y recibir novedades de MalaMía.</span>
-        </label>
-        <button type="submit" class="btn btn-primary">Suscribirme</button>
-        <p id="nl-msg" class="form-feedback">¡Gracias por apuntarte! Revisa tu correo para confirmar la suscripción.</p>
-      </form>
-    </div>
-  </section>
-
-  <!-- 6. EPK / Prensa y Contratación (Abierto, sin contraseña) -->
-  <section id="epk">
-    <h2 class="section-title">EPK / Prensa y Contratación</h2>
-    <p class="section-subtitle">Acceso libre y directo para periodistas, blogueros, emisoras y promotores de salas.</p>
-
-    <div class="epk-grid">
-      <div>
-        <h3 style="margin-bottom: 0.75rem;">Biografía corta</h3>
-        <p style="color: var(--texto-suave); margin-bottom: 1.5rem;">
-          MalaMía es una banda madrileña de pop-rock melódico que apuesta por canciones directas, guitarras con carácter y letras sin artificios. Con su primer single, <em>«Ha valido la pena»</em>, inauguran una etapa centrada en el directo honesto y el sonido orgánico.
-        </p>
-
-        <h3 style="margin-bottom: 0.75rem;">Datos clave</h3>
-        <ul style="color: var(--texto-suave); padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem;">
-          <li><strong>Estilo:</strong> Pop-rock melódico / Rock suave</li>
-          <li><strong>Ciudad:</strong> Madrid, España</li>
-          <li><strong>Primer single:</strong> «Ha valido la pena»</li>
-        </ul>
-      </div>
-
-      <div class="epk-card">
-        <h3>Material descargable</h3>
-        <p style="font-size: 0.9rem; color: var(--texto-suave);">Recursos listos para publicación (sustituye estos enlaces por tus carpetas de Google Drive o Dropbox).</p>
-        <a href="#" class="btn btn-primary" target="_blank" rel="noopener">Descargar fotos en alta resolución</a>
-        <a href="#" class="btn btn-outline" target="_blank" rel="noopener">Descargar dossier de prensa (PDF)</a>
-        <a href="public/images/logo.svg" class="btn btn-outline" download>Descargar logo oficial (SVG)</a>
-        <a href="#" class="btn btn-outline" target="_blank" rel="noopener">Rider técnico y stage plot</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. Formulario de contacto -->
-  <section id="contacto">
-    <h2 class="section-title">Contacto</h2>
-    <p class="section-subtitle">Para contratación, entrevistas, colaboraciones o cualquier consulta.</p>
-
-    <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('ct-msg').style.display='block';">
-      <input type="text" placeholder="Nombre o medio / sala" required />
-      <input type="email" placeholder="Correo electrónico" required />
-      <select required>
-        <option value="">Selecciona un asunto</option>
-        <option value="contratacion">Contratación / Conciertos</option>
-        <option value="prensa">Prensa / Entrevistas</option>
-        <option value="otros">Otros</option>
-      </select>
-      <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
-      <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Enviar mensaje</button>
-      <p id="ct-msg" class="form-feedback">Mensaje enviado correctamente. Te responderemos lo antes posible.</p>
-    </form>
-  </section>
-
-  <!-- Pie de página -->
-  <footer id="legal">
-    <div class="brand" style="justify-content: center;">
-      <img src="public/images/logo.svg" alt="MalaMía" onerror="this.style.display='none'" />
-      <span>MalaMía</span>
-    </div>
-    <div class="footer-links">
-      <a href="#" target="_blank" rel="noopener">Instagram</a>
-      <a href="#" target="_blank" rel="noopener">TikTok</a>
-      <a href="#" target="_blank" rel="noopener">YouTube</a>
-      <a href="#" target="_blank" rel="noopener">Spotify</a>
-    </div>
-    <div class="footer-links" style="font-size: 0.78rem;">
-      <a href="#">Aviso legal</a>
-      <a href="#">Política de privacidad</a>
-      <a href="#">Política de cookies</a>
-    </div>
-    <p style="font-size: 0.78rem; color: var(--texto-suave);">© 2026 MalaMía. Todos los derechos reservados.</p>
-  </footer>
-
-</body>
-</html>
