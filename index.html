@@ -134,62 +134,66 @@ background-attachment: fixed;
     }
     .btn-outline:hover { background: var(--madera-oscura); }
 
-    .hero {
+.hero {
       position: relative;
       min-height: 100vh;
       max-width: 100%;
-      padding-top: 7rem;
+      padding: 8rem 1.5rem 3.5rem;
       display: flex;
-      align-items: center;
+      align-items: flex-end;
       justify-content: center;
       text-align: center;
       overflow: hidden;
       background:
         linear-gradient(
           to bottom,
-          rgba(14, 14, 14, 0.22) 0%,
-          rgba(14, 14, 14, 0.48) 58%,
-          rgba(14, 14, 14, 0.96) 100%
+          rgba(14, 14, 14, 0.12) 0%,
+          rgba(14, 14, 14, 0.25) 45%,
+          rgba(14, 14, 14, 0.86) 82%,
+          rgba(14, 14, 14, 1) 100%
         ),
-        url('public/images/hero-banda.jpg') center 25% / cover no-repeat;
+        url('public/images/hero-banda.jpg') center 20% / cover no-repeat;
     }
-    .hero-inner {
+   .hero-inner {
       max-width: 820px;
-      padding: 2rem 1.5rem;
+      padding: 0 1.5rem;
     }
-    .eyebrow {
+    .hero .eyebrow {
       text-transform: uppercase;
-      letter-spacing: 0.18em;
+      letter-spacing: 0.16em;
       font-size: 0.8rem;
-      color: var(--cuero-claro);
+      color: var(--acento-claro);
       margin-bottom: 1rem;
     }
     .hero h1 {
-      font-size: clamp(2.8rem, 7vw, 4.8rem);
-      line-height: 1.1;
-      margin-bottom: 1rem;
+      font-size: clamp(2.5rem, 6vw, 4.2rem);
+      line-height: 1.12;
+      margin-bottom: 0.65rem;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.8);
     }
     .hero p {
       color: var(--texto-suave);
       font-size: 1.1rem;
-      margin-bottom: 2rem;
+      margin-bottom: 1.25rem;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
     }
-    .platform-links {
+    .hero .platform-links {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 0.8rem;
-      margin-bottom: 2.2rem;
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
     }
-    .embed-box {
-      background: var(--bg-carbon);
+    .hero .embed-box {
+      background: rgba(22, 21, 20, 0.72);
       border: 1px solid var(--borde);
-      padding: 1.25rem;
       border-radius: 6px;
+      padding: 0.95rem 1.2rem;
       max-width: 560px;
       margin: 0 auto;
       font-size: 0.9rem;
       color: var(--texto-suave);
+      backdrop-filter: blur(6px);
     }
 
     .gallery-grid {
