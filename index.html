@@ -350,6 +350,19 @@ background-attachment: fixed;
         gap: 1rem;
       }
       nav ul.open { display: flex; }
+    
+      .gallery-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 1rem;
+        padding-bottom: 0.75rem;
+      }
+      .gallery-item {
+        flex: 0 0 85%;
+        scroll-snap-align: center;
+      }
+    
       .tour-row { grid-template-columns: 1fr; gap: 0.35rem; }
       .epk-grid { grid-template-columns: 1fr; padding: 1.5rem; }
     }
