@@ -632,11 +632,20 @@ background-attachment: fixed;
         btn.textContent = 'Enviar mensaje';
       }
     });
-    document.querySelectorAll('#nav-menu a').forEach(link => {
-  link.addEventListener('click', () => {
-    document.getElementById('nav-menu').classList.remove('open');
-  });
-});
+  const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
   </script>
   </section>
 
