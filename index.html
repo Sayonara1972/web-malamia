@@ -243,6 +243,19 @@ background-attachment: fixed;
       scrollbar-width: thin;
       scrollbar-color: var(--cuero) transparent;
     }
+    .shop-grid::-webkit-scrollbar {
+      height: 6px;
+    }
+    .shop-grid::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .shop-grid::-webkit-scrollbar-thumb {
+      background: var(--cuero);
+      border-radius: 999px;
+    }
+    .shop-grid::-webkit-scrollbar-thumb:hover {
+      background: var(--cuero-claro);
+    }
     .product-card {
       flex: 0 0 320px;
       scroll-snap-align: start;
