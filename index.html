@@ -381,6 +381,25 @@ background-attachment: fixed;
         scrollbar-width: thin;
         scrollbar-color: var(--cuero) transparent;
       }
+      .gallery-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 1rem;
+        padding-bottom: 0.75rem;
+        scrollbar-width: thin;
+        scrollbar-color: var(--cuero) transparent;
+      }
+      .gallery-grid::-webkit-scrollbar {
+        height: 6px;
+      }
+      .gallery-grid::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .gallery-grid::-webkit-scrollbar-thumb {
+        background: var(--cuero);
+        border-radius: 999px;
+      }
       .gallery-item {
         flex: 0 0 85%;
         scroll-snap-align: center;
